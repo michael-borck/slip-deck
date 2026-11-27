@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Slip Deck — 24 cards</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Slip Deck — 24 cards">
+<meta property="og:description" content="A free deck of 24 cards for the days a pocket notebook system slips. One slip, one fix per card. No sign-up, no email.">
+<meta property="og:url" content="https://michael-borck.github.io/slip-deck/">
+<meta name="description" content="A free deck of 24 cards for the days a pocket notebook system slips. One slip, one fix per card. No sign-up, no email.">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E6EAE7;--surface:#F1F4F2;--card:#FFFFFF;--text:#17211E;--muted:#4C5A55;--accent:#2F6F55;--rule:#C9D2CD;
+--paper:#F6F8F3;--dot:#B7C4B8;--ink:#1B2A57;--hl:#F4DC6B;--shadow:rgba(23,33,30,.22);--head:#1B2A57;
+--hand:"Kalam","Bradley Hand",cursive;--sans:"Public Sans",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151B19;--surface:#1D2523;--card:#1A211F;--text:#E3EAE6;--muted:#9DAAA4;--accent:#6FBF9B;--rule:#34403B;--shadow:rgba(0,0,0,.55);--head:#E3EAE6}}
+:root[data-theme="dark"]{--bg:#151B19;--surface:#1D2523;--card:#1A211F;--text:#E3EAE6;--muted:#9DAAA4;--accent:#6FBF9B;--rule:#34403B;--shadow:rgba(0,0,0,.55);--head:#E3EAE6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.kicker{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.hl{background:linear-gradient(transparent 12%,var(--hl) 12% 88%,transparent 88%);color:#1B2A57;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.12;margin-top:10px;max-width:720px}
+section{padding:64px 0}
+section.alt{background:var(--surface);border-block:1px solid var(--rule)}
+
+.hero{padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-family:var(--hand);font-weight:700;font-size:clamp(42px,6vw,64px);line-height:1.04;margin-top:12px;color:var(--head)}
+.lede{font-size:18px;color:var(--muted);margin-top:18px;max-width:540px}
+.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:6px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn.ghost{color:var(--accent)}
+.note{margin-top:14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+/* card fan */
+.fan{position:relative;height:300px;max-width:380px;margin:0 auto;width:100%}
+.mini{position:absolute;left:50%;top:50%;width:250px;height:180px;margin:-90px 0 0 -125px;background:#fff;border-radius:10px;box-shadow:0 14px 30px -12px var(--shadow),0 1px 0 var(--shadow);padding:14px 16px;display:flex;flex-direction:column;color:#17211E}
+.mini:nth-child(1){transform:rotate(-9deg) translate(-34px,8px)}
+.mini:nth-child(2){transform:rotate(-2deg) translate(-6px,-6px)}
+.mini:nth-child(3){transform:rotate(6deg) translate(30px,14px)}
+.mini .chip{align-self:flex-start;font-size:9px;font-weight:800;letter-spacing:.1em;color:#fff;background:var(--c);border-radius:20px;padding:3px 9px}
+.mini h3{font-family:var(--hand);font-size:22px;line-height:1.1;color:#1B2A57;margin-top:8px}
+.mini p{font-size:11.5px;color:#4C5A55;margin-top:4px;line-height:1.35}
+.mini .line{margin-top:auto;font-family:var(--hand);font-size:15px;color:var(--c);border-top:1px solid rgba(27,42,87,.15);padding-top:5px}
+
+.groups{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px}
+.grp{border-top:4px solid var(--c);padding-top:12px}
+.grp .n{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--c);text-transform:uppercase}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .grp .n{filter:brightness(2.2) saturate(.8)}}
+:root[data-theme="dark"] .grp .n{filter:brightness(2.2) saturate(.8)}
+.grp h3{font-size:17px;margin:4px 0}
+.grp p{font-family:var(--hand);font-size:17px;color:var(--muted);line-height:1.3}
+
+.steps{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.step{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:22px}
+.step .n{font-family:var(--hand);font-size:32px;font-weight:700;color:var(--accent);line-height:1}
+.step h3{font-family:var(--hand);font-size:22px;margin:6px 0 6px}
+.step p{font-size:15px;color:var(--muted)}
+
+.dl{margin-top:36px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--card)}
+.dl a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 20px;text-decoration:none;color:var(--text);border-bottom:1px solid var(--rule)}
+.dl a:last-child{border-bottom:0}
+.dl a:hover{background:var(--surface)}
+.dl .what{font-weight:700;font-size:15px}
+.dl .what span{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+.dl .fmt{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--accent);text-transform:uppercase;white-space:nowrap}
+footer{padding:30px 0;border-top:1px solid var(--rule);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--accent)}
+@media (max-width:820px){.hero{padding:40px 0}.hero .wrap{grid-template-columns:1fr;gap:28px}.fan{height:260px}}
+@media (max-width:420px){.mini{width:220px;margin-left:-110px}.mini:nth-child(1){transform:rotate(-8deg) translate(-18px,8px)}.mini:nth-child(3){transform:rotate(6deg) translate(16px,14px)}}
+@media (max-width:640px){.dl a{flex-direction:column;gap:4px}}
+</style></head><body>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="kicker">Next Page · 24 cards</div>
+    <h1>For the days the notebook <span class="hl">slips.</span></h1>
+    <p class="lede">Twenty-four cards, one per way a pocket notebook system goes wrong. Each names the slip, why it happens, and the one small move that fixes it. A companion to <b>Next Page</b>, and useful with any paper list.</p>
+    <div class="btns">
+      <a class="btn primary" href="deck/slip-deck-guide.html">Find your slip</a>
+      <a class="btn ghost" href="deck/slip-deck-24-print.html">Print the deck</a>
+    </div>
+    <div class="note">No sign-up. No email. Print as many as you like.</div>
+  </div>
+  <div class="fan" aria-hidden="true">
+    <div class="mini" style="--c:#8A6A1F"><span class="chip">THE GAP</span><h3>Missed a week</h3><p>Don&rsquo;t catch up. Date a fresh page for today.</p><div class="line">Start on today&rsquo;s page.</div></div>
+    <div class="mini" style="--c:#1B2A57"><span class="chip">THE LIST</span><h3>Moved three times</h3><p>Shrink it to the first step, date it, or strike it out.</p><div class="line">Shrink it, date it or drop it.</div></div>
+    <div class="mini" style="--c:#6B3F5A"><span class="chip">THE DRIFT</span><h3>The new-system itch</h3><p>Write the itch on tomorrow&rsquo;s page. Wait two Sundays.</p><div class="line">Change a rule, not the system.</div></div>
+  </div>
+</div></header>
+
+<section class="alt"><div class="wrap">
+  <div class="kicker">What&rsquo;s in it</div>
+  <h2>Five groups. One slip and one fix per card.</h2>
+  <div class="groups">
+    <div class="grp" style="--c:#1B2A57"><div class="n">The list · 5</div><h3>What goes on the page</h3><p>Plan the hours you have, not the day you want.</p></div>
+    <div class="grp" style="--c:#2F6F55"><div class="n">The day · 5</div><h3>Working through it</h3><p>A small day done beats a big day dodged.</p></div>
+    <div class="grp" style="--c:#8A6A1F"><div class="n">The gap · 4</div><h3>Coming back after a break</h3><p>Leave the gap. Date today.</p></div>
+    <div class="grp" style="--c:#2F5D6B"><div class="n">Off the page · 5</div><h3>What a day page can&rsquo;t hold</h3><p>Paper holds the day. The phone holds the date.</p></div>
+    <div class="grp" style="--c:#6B3F5A"><div class="n">The drift · 5</div><h3>When the system becomes the work</h3><p>The list is not the work.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker">How to use it</div>
+  <h2>Keep the deck at home. Carry one card.</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Tick</h3><p>Once a month, read down the one-page guide. Tick only what has happened twice. Once is just a day.</p></div>
+    <div class="step"><div class="n">2</div><h3>Pull one card</h3><p>Take the card for the tick that cost you most. One fix at a time, so you can tell whether it worked.</p></div>
+    <div class="step"><div class="n">3</div><h3>Tuck it in</h3><p>Put it inside the notebook cover until you stop needing to read it. Then it&rsquo;s part of your system.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="download"><div class="wrap">
+  <div class="kicker">Downloads</div>
+  <h2>Print it yourself.</h2>
+  <div class="dl">
+    <a href="deck/slip-deck-24-print.html"><span class="what">The deck — 24 cards<span>Print &amp; cut, A4 at 100%. Eight cards per sheet, cover first.</span></span><span class="fmt">HTML → print</span></a>
+    <a href="deck/slip-deck-guide.html"><span class="what">Find your slip<span>One page: tick what happened twice, pull that card.</span></span><span class="fmt">HTML → print</span></a>
+    <a href="deck/slip-deck-24-cards.md"><span class="what">The cards, in Markdown<span>Read, quote, adapt for yourself.</span></span><span class="fmt">Markdown</span></a>
+    <a href="https://michael-borck.github.io/next-page/"><span class="what">Next Page, the system<span>The three rules, the inside-cover cards and the fold-up guide.</span></span><span class="fmt">Companion</span></a>
+    <a href="https://github.com/michael-borck/slip-deck"><span class="what">Everything, in the open<span>Markdown source, print layouts and the provenance of every card.</span></span><span class="fmt">Repository</span></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Change a rule, not the system.</span>
+  <span>Companion to <a href="https://michael-borck.github.io/next-page/">Next Page</a></span>
+  <span>Dr Michael Borck · borck.consulting</span>
+</div></footer>
+</body></html>
