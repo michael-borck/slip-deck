@@ -25,6 +25,14 @@ growth rule. Each card's move maps to one of these pieces.
   stopping, starting small after a gap. Cards 02, 08, 09, 11, 12, 23.
 - **Andrea Cannavina, D-A-F-T.** Defer, act, file, toss as the evening sort.
   Cards 04, 14.
+- **BJ Fogg, *Tiny Habits* (2019); James Clear, *Atomic Habits* (2018).**
+  Anchoring a habit to an existing one; "never miss twice". Cards 11, 22.
+- **Kahneman & Tversky, the planning fallacy (1979).** We underestimate our own
+  tasks, hence the capacity check. Card 01.
+
+Popular systems the deck does not use (Eisenhower matrix, Kanban apps, habit
+trackers, the 5 Second Rule, Autofocus) are compared on the Next Page
+acknowledgements page: https://michael-borck.github.io/next-page/acknowledgements.html
 
 ## Boundary with the Next Page printables
 

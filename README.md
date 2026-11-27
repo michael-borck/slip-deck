@@ -34,7 +34,10 @@ system's own guide, cards and fold-up booklet live in the Next Page repo.
 
 See `source/PROVENANCE.md`. Concept credit to Mark Forster (*Do It Tomorrow*),
 Ryder Carroll (Bullet Journal), David Allen (*Getting Things Done*), Neil Fiore
-(*The Now Habit*) and Andrea Cannavina (D-A-F-T). No text was copied.
+(*The Now Habit*), Andrea Cannavina (D-A-F-T), BJ Fogg and James Clear (habit
+stacking), and Kahneman & Tversky (the planning fallacy). No text was copied.
+The [Next Page acknowledgements](https://michael-borck.github.io/next-page/acknowledgements.html)
+compare the system with sixteen others.
 
 ## Licence
 
