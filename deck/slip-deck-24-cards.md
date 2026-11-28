@@ -20,6 +20,8 @@
 ### 02 · Everything is urgent
 **You notice:** You do the easy or loud ones and the one that matters waits.
 
+**Add-on:** Focus line
+
 **Why it goes wrong:** When every line looks the same, you pick the easiest or the loudest.
 
 **The move:** Mark one item in the margin: the one that would make today count. Give it the first thirty minutes, before email.
@@ -158,6 +160,8 @@
 ### 16 · Waiting on someone
 **You notice:** Things you’re waiting on keep nagging you.
 
+**Add-on:** Waiting for page
+
 **Why it goes wrong:** You’ve sent the email. It isn’t yours to do, but it isn’t done, so it haunts the list.
 
 **The move:** Start a Waiting for page at the back: who, what, date asked. Read it on Sunday and chase what’s stale.
@@ -167,6 +171,8 @@
 ### 17 · The big project
 **You notice:** A project clogs every page or never shows up.
 
+**Add-on:** Now page
+
 **Why it goes wrong:** A project doesn’t fit on a day page, so it clogs every list or never appears.
 
 **The move:** Give it a line on a Now page at the back: the goal and its next step. Only the next step goes on a day page. Five projects at most.
@@ -175,6 +181,8 @@
 
 ### 18 · Someday ideas
 **You notice:** Good ideas crowd the list or vanish.
+
+**Add-on:** Someday page
 
 **Why it goes wrong:** Good ideas either crowd the day list or disappear.
 
@@ -216,6 +224,8 @@
 ### 22 · Skipped Sundays
 **You notice:** The weekly flip-back keeps not happening.
 
+**Add-on:** Weekly review, if the flip keeps missing things
+
 **Why it goes wrong:** The weekly look back feels optional, so stuck tasks pile up unseen.
 
 **The move:** Hang it on something you already do on Sunday: coffee, the bins, the paper. Five minutes, notebook open.
@@ -236,6 +246,6 @@
 
 **Why it goes wrong:** Every slip suggests another page or rule, and the system gets as heavy as the ones that failed.
 
-**The move:** Add a fix only for a problem you’ve hit twice. Once a month, drop any back page you haven’t opened.
+**The move:** Add an add-on only for a slip you’ve hit twice, and give it an exit. First Sunday of the month: strike any you haven’t opened.
 
 *“Add on the second slip. Prune every month.”*

@@ -9,8 +9,8 @@ this repo.
 
 Next Page (`Projects/notebook`): the closed daily list, tomorrow's page for
 anything new, the five marks, dates to the phone, the Sunday look back, the back
-pages (Now, Waiting for, Someday) and the "add a rule only on the second slip"
-growth rule. Each card's move maps to one of these pieces.
+pages (Now, Waiting for, Someday), the core-and-add-ons model and the five
+add-on rules (trigger, place, hook, cost, exit). Each card's move maps to one of these pieces.
 
 ## Concept credit (ideas, not text)
 

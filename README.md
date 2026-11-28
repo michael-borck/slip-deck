@@ -8,8 +8,9 @@ tomorrow's page. Free product: no gate, no capture.
 
 ## The design
 
-Next Page starts at level 0 (three rules) and grows only when you hit the same
-problem twice. This deck is the menu of fixes for that moment. Each card names
+Next Page has a fixed core (three rules) and add-ons you plug in only when you
+hit the same problem twice. This deck is the menu of fixes for that moment.
+Cards whose fix is an add-on say so under the title. Each card names
 one slip, why it happens, and the one small move that fixes it.
 
 One organic size: 24 cards in five groups. The List (5), The Day (5),
